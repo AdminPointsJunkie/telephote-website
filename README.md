@@ -8,8 +8,7 @@ Windows UI preview, with no captured phone video.
 - Desktop downloads: GitHub Releases in this repository; do not commit ZIP/tar.gz archives.
 - Linux: linux.html and the homepage card link to v0.5.0. Keep the preview status, v4l2loopback/usbmuxd requirements and manual-update limit visible.
 - assets/linux-app.png is the 0.5.0 Avalonia headless UI render on Windows, with no phone video.
-- iPhone download: intentionally unavailable until a public App Store/TestFlight
-  URL is supplied. Replace the disabled button in `index.html` with that URL.
+- [Telephote for iPhone on the App Store](https://apps.apple.com/app/telephote/id6839120578) supports iOS 17 and later. The [Windows work-laptop setup guide](https://telephote.co/support/) explains both connection methods.
 - Download statistics and their retention are documented in privacy.html; this release does not change that collection. No iPhone app analytics.
 - Version 0.5.0 is a GitHub prerelease/manual download; stable in-app updates remain on 0.3.1.
 - audio.html describes microphone requirements and the unfinished native Windows USB route.
