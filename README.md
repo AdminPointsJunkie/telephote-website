@@ -11,7 +11,7 @@ Static marketing and setup site for the portable Windows app and Linux app. The 
 - Download statistics and their retention are documented in privacy.html; this release does not change that collection. No iPhone app analytics.
 - Version 0.5.0 is the latest release and is available through the Windows in-app updater or as a portable ZIP.
 - audio.html describes microphone requirements and the unfinished native Windows USB route.
-- The optional unsigned MSI is in the release assets for separately permitted PCs; the main download remains portable. No installer was run on the work PC.
+- Windows distribution is strictly portable ZIP only. No installer, added driver, elevation or security-policy change is a supported setup step.
 - Run the site locally with a static HTTP server.
 - Pricing: A$5 (AUD) for the iPhone app; the Windows companion is free.
 - Canonical website: https://telephote.co/
