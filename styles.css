@@ -56,3 +56,6 @@
   .launch-hero .hero-intro { font-size: 16px; }
   .launch-hero h1 span { display: inline; }
 }
+
+.linux-introduction { display: block; }
+.linux-introduction > div { max-width: 52rem; }
