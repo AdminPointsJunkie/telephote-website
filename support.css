@@ -8,3 +8,7 @@
 .setup-guide ol { padding-left: 1.3rem; }
 .setup-guide a { color: var(--mint); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.wifi-instructions { max-width: 34rem; margin: 1.5rem 0 2rem; }
+.wifi-instructions img { width: 100%; border-radius: 8px; }
+.wifi-instructions figcaption { margin-top: .6rem; color: var(--muted); font-size: .94rem; }
