@@ -1,16 +1,16 @@
 # Telephote website
 
-Static marketing and setup site for the portable Windows app and Linux preview. The website uses the Telephote application mark.
+Static marketing and setup site for the portable Windows app and Linux app. The website uses the Telephote application mark.
 
 - Hosting: GitHub Pages from `main`, repository root.
 - Desktop downloads: GitHub Releases in this repository; do not commit ZIP/tar.gz archives.
-- Linux: linux.html and the homepage card link to v0.5.0. Keep the preview status, v4l2loopback/usbmuxd requirements and manual-update limit visible.
+- Linux: linux.html and the homepage card link to v0.5.0. Keep the v4l2loopback/usbmuxd requirements and manual update instructions visible.
 - [Telephote for iPhone on the App Store](https://apps.apple.com/app/telephote/id6839120578) supports iOS 17 and later. The [Windows work-laptop setup guide](https://telephote.co/support/) explains both connection methods.
 - Download statistics and their retention are documented in privacy.html; this release does not change that collection. No iPhone app analytics.
-- Version 0.5.0 is a GitHub prerelease/manual download; stable in-app updates remain on 0.3.1.
+- Version 0.5.0 is available as a manual download. The stable Windows updater currently offers 0.3.1.
 - audio.html describes microphone requirements and the unfinished native Windows USB route.
 - The optional unsigned MSI is in the release assets for separately permitted PCs; the main download remains portable. No installer was run on the work PC.
-- Preview locally with a static HTTP server.
+- Run the site locally with a static HTTP server.
 - Pricing: A$5 (AUD) for the iPhone app; the Windows companion is free.
 - Canonical website: https://telephote.co/
 

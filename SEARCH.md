@@ -8,4 +8,4 @@ The [iPhone App Store listing](https://apps.apple.com/app/telephote/id6839120578
 
 References: https://developers.google.com/search/docs/appearance/ai-features and https://developers.openai.com/api/docs/bots
 
-Linux preview metadata and its dedicated crawlable setup page were added on 27 November 2026. Public download counts include Linux archives; the owner-private detailed tracking service remains private.
+Linux app metadata and its dedicated crawlable setup page were added on 27 November 2026. Public download counts include Linux archives; the owner-private detailed tracking service remains private.
