@@ -62,7 +62,6 @@
       "softwareVersion": "0.5.0",
       "url": "https://telephote.co/#downloads",
       "downloadUrl": "https://github.com/AdminPointsJunkie/telephote-website/releases/download/v0.5.0/Telephote-0.5.0-portable-x64.zip",
-
       "description": "Free portable Windows 11 x64 receiver for the Telephote iPhone app. Extract the ZIP and run Telephote.exe. Version 0.5.0 is a manual preview download.",
       "offers": {
         "@type": "Offer",
@@ -79,7 +78,6 @@
       "softwareVersion": "0.5.0",
       "url": "https://telephote.co/linux.html",
       "downloadUrl": "https://github.com/AdminPointsJunkie/telephote-website/releases/download/v0.5.0/Telephote-0.5.0-linux-x64.tar.gz",
-
       "description": "Free portable Linux phone webcam preview with iPhone QR pairing, Android camera inputs, picture controls, snapshots and recording. Meeting-app output requires an existing accessible v4l2loopback device; iPhone USB requires existing usbmuxd. Live phone and meeting-app testing remains pending.",
       "offers": {
         "@type": "Offer",
@@ -96,14 +94,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The Telephote iPhone app costs A$5 (Australian dollars), paid once. The portable Windows app and Linux preview are free. There are no Telephote subscriptions or recurring fees. Get Telephote on the App Store and download the free Windows companion to use your iPhone as a webcam. Third-party Android apps may charge separately."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use an Android phone as a webcam?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The separate Android test build accepts a phone’s built-in USB Webcam mode or a local MJPEG feed from an Android webcam app, such as IP Webcam or DroidCam Classic. USB Webcam mode needs no phone companion. Network streaming needs a compatible phone app. Physical Android testing is still in progress. Read the Android setup guide."
           }
         },
         {
@@ -184,7 +174,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="brand" href="./" aria-label="Telephote home"><img src="assets/telephote.png" width="42" height="42" alt=""><span>Telephote<span class="brand-dot">.</span></span></a>
-    <nav aria-label="Main navigation"><a href="#work-computers">For work computers</a><a href="android.html">Android</a><a href="linux.html">Linux</a><a class="nav-download" href="#downloads">Get Telephote <span aria-hidden="true">↗</span></a></nav>
+    <nav aria-label="Main navigation"><a href="#work-computers">For work computers</a><a href="linux.html">Linux</a><a class="nav-download" href="#downloads">Get Telephote <span aria-hidden="true">↗</span></a></nav>
   </header>
   <main id="main">
     <section class="hero wrap launch-hero" aria-labelledby="hero-title">
@@ -257,14 +247,8 @@
     </div></section>
 
 
-    <section class="section wrap android-section" id="android" aria-labelledby="android-title">
-      <div class="section-heading"><div><p class="eyebrow">ANDROID · SEPARATE TEST BUILD</p><h2 id="android-title">Another phone.<br>The same idea.</h2></div><p>Try a built-in USB webcam or a compatible Android camera app. Use this separate test build on Windows, or choose Android input in the Linux preview.</p></div>
-      <div class="download-cards"><article class="download-card"><h3>USB Webcam mode.</h3><p>If your phone offers <strong>USB → Webcam</strong>, connect it with a data cable and choose it in Telephote. No Android companion is needed for this mode.</p><p class="download-meta">Support depends on the phone manufacturer. Charging and file-transfer modes are not webcams.</p></article><article class="download-card"><h3>An Android camera app.</h3><p>Use IP Webcam, DroidCam Classic or a compatible local MJPEG feed on the same network. Enter the phone’s IP and port in Telephote.</p><p class="download-meta">No separate Windows client. Third-party app pricing and limits apply. RTSP and proprietary USB protocols are not supported.</p></article></div>
-      <div class="android-download"><div><span class="badge">Android testing</span><h3>Telephote Android Test</h3><p>Free Windows 11 x64 ZIP · 0.3.1-android.2 · In-app updates included.</p><p class="download-meta">Physical Android and Android-to-Teams verification is still pending. Keep the regular app closed when testing Teams output.</p></div><div><a class="button primary" href="https://github.com/AdminPointsJunkie/telephote-website/releases/download/v0.3.1-android.2/Telephote-Android-Test-x64.zip">Download Android test ZIP <span aria-hidden="true">↓</span></a><a class="small-link" href="android.html">Android setup &amp; compatibility →</a></div></div>
-    </section>
     <section class="section wrap faq-section" aria-labelledby="faq-title"><div><p class="eyebrow">A FEW USEFUL DETAILS</p><h2 id="faq-title">Before your<br>first call.</h2></div><div class="faq-list">
       <details><summary>How much does Telephote cost?</summary><p>The Telephote iPhone app costs A$5 (Australian dollars), paid once. The portable Windows app and Linux preview are free. There are no Telephote subscriptions or recurring fees. Get Telephote on the App Store and download the free Windows companion to use your iPhone as a webcam. Third-party Android apps may charge separately.</p></details>
-      <details><summary>Can I use an Android phone as a webcam?</summary><p>The separate Android test build accepts a phone’s built-in USB Webcam mode or a local MJPEG feed from an Android webcam app, such as IP Webcam or DroidCam Classic. USB Webcam mode needs no phone companion. Network streaming needs a compatible phone app. Physical Android testing is still in progress. <a href="android.html">Read the Android setup guide</a>.</p></details>
       <details><summary>Can I update without downloading a ZIP each time?</summary><p>Windows version 0.3.1 and the Windows Android test build include Updates → Check for updates. Download a newer matching version inside the app, stop camera and recording, then choose Restart &amp; update. Users of older versions need to extract the updater-enabled ZIP once. Linux preview updates are manual: extract the new archive into a new folder. The 0.5.0 preview is a manual download and is not offered by the stable updater. <a href="updates.html">Read the update guide</a>.</p></details>
       <details><summary>Does Telephote support Linux?</summary><p>Yes, a separate free preview targets Ubuntu 24.04+ and Linux Mint 22+ on Intel/AMD 64-bit PCs. It includes iPhone QR pairing, existing usbmuxd USB support, Android MJPEG/UVC inputs, picture controls and recording. Meeting-app output needs an existing accessible v4l2loopback device. Version 0.5.0 passed headless UI and video checks on Windows. Native Linux audio, physical phones and live meeting calls still need testing. <a href="linux.html">Read the Linux setup guide</a>.</p></details>
       <details><summary>Does “portable” really mean no Windows installer?</summary><p>Yes. Extract the complete ZIP and run Telephote.exe from its folder. The Windows runtime is included. The iPhone companion is a separate app that needs to be installed on your phone.</p></details>
@@ -276,6 +260,6 @@
     </div></section>
     <aside class="wrap download-stat" aria-label="Download statistics"><strong data-download-count>Download count loading…</strong><span>GitHub app downloads across Windows, Android test and Linux releases, including updates and repeat downloads. <a href="privacy.html">Download privacy</a></span></aside>
   </main>
-  <footer class="wrap footer"><a class="brand" href="./"><img src="assets/telephote.png" width="34" height="34" alt=""><span>Telephote<span class="brand-dot">.</span></span></a><p>Your phone. Your desktop webcam.</p><div class="footer-links"><a href="audio.html">Microphone</a><a href="linux.html">Linux</a><a href="android.html">Android</a><a href="updates.html">Updates</a><a href="privacy.html">Download privacy</a><a href="/privacy/">App privacy</a><a href="/support/">Support</a><a href="#downloads">Downloads ↑</a></div><small>iPhone is a trademark of Apple Inc. Windows and Microsoft Teams are trademarks of Microsoft. Telephote is an independent product. <a href="assets/Tux-Copyright.txt">Tux: Larry Ewing, The GIMP and contributors</a> · <a href="https://commons.wikimedia.org/wiki/File:Tux.svg">Artwork source</a>.</small></footer>
+  <footer class="wrap footer"><a class="brand" href="./"><img src="assets/telephote.png" width="34" height="34" alt=""><span>Telephote<span class="brand-dot">.</span></span></a><p>Your phone. Your desktop webcam.</p><div class="footer-links"><a href="audio.html">Microphone</a><a href="linux.html">Linux</a><a href="updates.html">Updates</a><a href="privacy.html">Download privacy</a><a href="/privacy/">App privacy</a><a href="/support/">Support</a><a href="#downloads">Downloads ↑</a></div><small>iPhone is a trademark of Apple Inc. Windows and Microsoft Teams are trademarks of Microsoft. Telephote is an independent product. <a href="assets/Tux-Copyright.txt">Tux: Larry Ewing, The GIMP and contributors</a> · <a href="https://commons.wikimedia.org/wiki/File:Tux.svg">Artwork source</a>.</small></footer>
 </body>
 </html>
