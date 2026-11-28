@@ -2,7 +2,7 @@
 
 Static marketing and setup site for the portable Windows app and Linux preview. The iPhone artwork
 is shared with the iPhone application. `assets/windows-app.png` is a rendered
-Windows UI preview, with no captured phone video. The homepage and setup guide pair the Windows receiver’s Connect screen with the released iPhone Wi-Fi setup screen. Both captures show the apps before pairing.
+Windows UI preview, with no captured phone video.
 
 - Hosting: GitHub Pages from `main`, repository root.
 - Desktop downloads: GitHub Releases in this repository; do not commit ZIP/tar.gz archives.
