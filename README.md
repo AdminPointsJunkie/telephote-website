@@ -2,7 +2,7 @@
 
 Static marketing and setup site for the portable Windows app and Linux preview. The iPhone artwork
 is shared with the iPhone application. `assets/windows-app.png` is a rendered
-Windows UI preview, with no captured phone video.
+Windows UI preview, with no captured phone video. The homepage and setup guide pair the Windows receiver’s Connect screen with the released iPhone Wi-Fi setup screen. Both captures show the apps before pairing.
 
 - Hosting: GitHub Pages from `main`, repository root.
 - Desktop downloads: GitHub Releases in this repository; do not commit ZIP/tar.gz archives.
@@ -25,8 +25,7 @@ applications. Prices match the visible download cards. No ratings or reviews are
 invented; structured data does not guarantee a Google rich result.
 
 `sitemap.xml` lists https://telephote.co/. Canonical, social, structured-data and
-robots sitemap URLs all use that domain. Google Search Console ownership
-verification and sitemap submission are separate follow-up steps.
+robots sitemap URLs all use that domain. The HTTPS URL-prefix property is verified in Google Search Console and the sitemap was successfully submitted on 29 November 2026. Keep its Google verification HTML file at the repository root.
 
 ## telephote.co / GoDaddy
 
