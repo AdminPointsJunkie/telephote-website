@@ -1,5 +1,7 @@
 # Telephote website
 
+**Using the app? Start with the [Telephote user guide](USER-GUIDE.md).**
+
 Static marketing and setup site for the portable Windows app and Linux app. The website uses the Telephote application mark.
 
 - Hosting: GitHub Pages from `main`, repository root.
