@@ -62,23 +62,3 @@
 
 .linux-introduction { display: block; }
 .linux-introduction > div { max-width: 52rem; }
-
-.connection-heading {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px 24px;
-  margin-bottom: 28px;
-}
-.connection-heading .text-link { color: var(--mint); }
-.connection-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-.connection-choices figure { margin: 0; }
-.connection-choices img { display: block; width: 100%; height: auto; border-radius: 10px; }
-.connection-choices figcaption { padding-top: 18px; }
-.connection-choices h3 { margin-bottom: 7px; }
-.connection-choices p { margin: 0; max-width: 48ch; color: var(--muted); font-size: 15px; }
-@media (max-width: 700px) {
-  .connection-choices { grid-template-columns: 1fr; gap: 30px; }
-  .connection-choices figcaption { padding-top: 12px; }
-}
