@@ -8,7 +8,7 @@ Static marketing and setup site for the portable Windows app and Linux app. The 
 - Desktop downloads: GitHub Releases in this repository; do not commit ZIP/tar.gz archives.
 - Linux: linux.html and the homepage card link to v0.5.0. Keep the v4l2loopback/usbmuxd requirements and manual update instructions visible.
 - [Telephote for iPhone on the App Store](https://apps.apple.com/app/telephote/id6839120578) supports iOS 17 and later. The [Windows work-laptop setup guide](https://telephote.co/support/) explains both connection methods.
-- Download statistics and their retention are documented in privacy.html; this release does not change that collection. No iPhone app analytics.
+- Public download counts come from GitHub. The iPhone app has no analytics.
 - Version 0.5.0 is the latest release and is available through the Windows in-app updater or as a portable ZIP.
 - audio.html describes microphone requirements and the unfinished native Windows USB route.
 - Windows distribution is strictly portable ZIP only. No installer, added driver, elevation or security-policy change is a supported setup step.
