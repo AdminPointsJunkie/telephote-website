@@ -62,3 +62,11 @@
 
 .linux-introduction { display: block; }
 .linux-introduction > div { max-width: 52rem; }
+
+/* Clear purchase terms and requirements beside the primary action. */
+.hero-offer{font-size:18px;line-height:1.7;max-width:540px;margin:24px 0;color:var(--ink)}
+.hero-offer strong{color:var(--mint)}
+.hero-requirements{font-size:13px;line-height:1.7;color:var(--muted);max-width:540px;margin-top:18px}
+.compatibility-section{scroll-margin-top:24px}
+.compatibility-section .work-benefits article>span{font-size:16px}
+@media(max-width:900px){.hero-offer,.hero-requirements{margin-left:auto;margin-right:auto}}
