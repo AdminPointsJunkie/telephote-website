@@ -4,7 +4,7 @@ Telephote connects your iPhone camera to Windows over local Wi-Fi or supported U
 
 [Download the latest release](https://github.com/AdminPointsJunkie/telephote-website/releases/latest) · [Get the iPhone app](https://apps.apple.com/app/telephote/id6839120578) · [Website](https://telephote.co/)
 
-Updated 29 November 2026. The current public Windows release is **0.5.0**. Features being prepared for **0.5.1 with iPhone build 8** are described separately below; they are not available simply by updating the released Windows app.
+Updated 6 December 2026. Windows **0.5.1** is camera-only: microphone controls and audio setup are absent. Extract the complete ZIP into a new folder and open its top-level **Telephote.exe**; supporting files stay in **app/**. First launch adds a desktop shortcut. Upgrading from 0.5.0 or earlier requires one manual extraction. Any microphone instructions below apply only to Linux development builds, not Windows.
 
 ## Set up Windows
 
